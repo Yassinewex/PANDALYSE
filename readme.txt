@@ -6,10 +6,10 @@
 ---
 
 ## ✨ Key Features
-- 💬 **Multilingual Natural Language Queries:** Ask questions and run data analysis in **French**, **Arabic**, **Darija**, and **English**.
-- 📂 **Multi-Format Data Ingestion:** Load and inspect datasets from **CSV**, **Excel**, **TXT/TSV**, and **PDF** files.
-- 📊 **Analytics, Quality Diagnostics & Visualizations:** Automated statistical summaries, data quality checks, and interactive charts powered by **pandas**, **NumPy**, **Matplotlib**, and **Plotly**.
-- 🐍 **Controlled Python Code & Multi-Format Exports:** Generates controlled Python analysis code and exports results to **PDF**, **Excel**, **CSV**, and standalone `.py` scripts.
+* 💬 **Multilingual Natural Language Queries:** Ask questions and run data analysis in **French**, **Arabic**, **Darija**, and **English**.
+* 📂 **Multi-Format Data Ingestion:** Load and inspect datasets from **CSV**, **Excel**, **TXT/TSV**, and **PDF** files.
+* 📊 **Analytics, Quality Diagnostics & Visualizations:** Automated statistical summaries, data quality checks, and interactive charts powered by **pandas**, **NumPy**, **Matplotlib**, and **Plotly**.
+* 🐍 **Controlled Python Code & Multi-Format Exports:** Generates controlled Python analysis code and exports results to **PDF**, **Excel**, **CSV**, and standalone `.py` scripts.
 
 ---
 
@@ -34,7 +34,7 @@ PANDALYSE/
 ## 🚀 Installation & Usage
 1. **Clone the repository and enter the project directory:**
 ```bash
-git clone https://github.com/Yassinewex/PANDALYSE.git
+git clone [https://github.com/Yassinewex/PANDALYSE.git](https://github.com/Yassinewex/PANDALYSE.git)
 cd PANDALYSE/pandalyse_project
 ```
 
