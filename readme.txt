@@ -1,15 +1,15 @@
 # 🐼 Pandalyse — Overview
 
 ## 📌 Overview
-**Pandalyse** is an intelligent web-based data analysis application built with Python and Streamlit. It lets users upload datasets (**CSV**, **Excel**, **TXT/TSV**, **PDF**) and query them in natural language across **French**, **Arabic**, **Darija**, and **English** to generate descriptive statistics, data quality diagnostics, interactive charts, controlled Python code, and multi-format exports (**PDF**, **Excel**, **CSV**, and `.py` scripts)[cite: 8].
+**Pandalyse** is an intelligent web-based data analysis application built with Python and Streamlit. It lets users upload datasets (**CSV**, **Excel**, **TXT/TSV**, **PDF**) and query them in natural language across **French**, **Arabic**, **Darija**, and **English** to generate descriptive statistics, data quality diagnostics, interactive charts, controlled Python code, and multi-format exports (**PDF**, **Excel**, **CSV**, and `.py` scripts).
 
 ---
 
 ## ✨ Key Features
-- 💬 **Multilingual Natural Language Queries:** Ask questions and run data analysis in **French**, **Arabic**, **Darija**, and **English**[cite: 8].
-- 📂 **Multi-Format Data Ingestion:** Load and inspect datasets from **CSV**, **Excel**, **TXT/TSV**, and **PDF** files[cite: 8].
-- 📊 **Analytics, Quality Diagnostics & Visualizations:** Automated statistical summaries, data quality checks, and interactive charts powered by **pandas**, **NumPy**, **Matplotlib**, and **Plotly**[cite: 8].
-- 🐍 **Controlled Python Code & Multi-Format Exports:** Generates controlled Python analysis code and exports results to **PDF**, **Excel**, **CSV**, and standalone `.py` scripts[cite: 8].
+- 💬 **Multilingual Natural Language Queries:** Ask questions and run data analysis in **French**, **Arabic**, **Darija**, and **English**.
+- 📂 **Multi-Format Data Ingestion:** Load and inspect datasets from **CSV**, **Excel**, **TXT/TSV**, and **PDF** files.
+- 📊 **Analytics, Quality Diagnostics & Visualizations:** Automated statistical summaries, data quality checks, and interactive charts powered by **pandas**, **NumPy**, **Matplotlib**, and **Plotly**.
+- 🐍 **Controlled Python Code & Multi-Format Exports:** Generates controlled Python analysis code and exports results to **PDF**, **Excel**, **CSV**, and standalone `.py` scripts.
 
 ---
 
@@ -34,7 +34,7 @@ PANDALYSE/
 ## 🚀 Installation & Usage
 1. **Clone the repository and enter the project directory:**
 ```bash
-git clone [https://github.com/Yassinewex/PANDALYSE.git](https://github.com/Yassinewex/PANDALYSE.git)
+git clone https://github.com/Yassinewex/PANDALYSE.git
 cd PANDALYSE/pandalyse_project
 ```
 
@@ -47,5 +47,3 @@ pip install -r requirements.txt
 ```bash
 streamlit run pandalyse_agent.py
 ```
-
-
