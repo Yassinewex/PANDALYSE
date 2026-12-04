@@ -1,47 +1,51 @@
-====================================================================
-PANDALYSE - GUIDE DE DEPLOIEMENT ET D'EXECUTION
-====================================================================
+# 🐼 Pandalyse — Overview
 
-1. DESCRIPTION DU PROJET
-Pandalyse est une application web intelligente d'analyse de donnees en
-langage naturel (francais, arabe, darija et anglais) basee sur Python,
-pandas, NumPy, matplotlib, Plotly et Streamlit. Elle permet de charger
-des fichiers (CSV, Excel, TXT/TSV, PDF), d'obtenir des statistiques,
-un diagnostic qualite, des graphiques et du code Python controle, puis
-d'exporter les resultats (PDF, Excel, CSV, script .py).
+## 📌 Overview
+**Pandalyse** is an intelligent web-based data analysis application built with Python and Streamlit. It lets users upload datasets (**CSV**, **Excel**, **TXT/TSV**, **PDF**) and query them in natural language across **French**, **Arabic**, **Darija**, and **English** to generate descriptive statistics, data quality diagnostics, interactive charts, controlled Python code, and multi-format exports (**PDF**, **Excel**, **CSV**, and `.py` scripts)[cite: 8].
 
-2. CONTENU DU DEPOT GITHUB
-- pandalyse_project/ : code source (pandalyse_agent.py), configuration
-  (.streamlit/config.toml), dependances (requirements.txt), jeu de
-  donnees exemple (sample_datasets/Dataset_ozone.pdf) et sorties
-  (outputs/).
-- Pandalyse rapport 5.pdf : rapport complet du projet.
-- Pandalyse_presentation.pptx : support de presentation.
-- readme.txt : ce guide de deploiement.
+---
 
-3. PREREQUIS
-- Python 3.x installe sur la machine.
-- Connexion internet (pour installer les bibliotheques via pip).
+## ✨ Key Features
+- 💬 **Multilingual Natural Language Queries:** Ask questions and run data analysis in **French**, **Arabic**, **Darija**, and **English**[cite: 8].
+- 📂 **Multi-Format Data Ingestion:** Load and inspect datasets from **CSV**, **Excel**, **TXT/TSV**, and **PDF** files[cite: 8].
+- 📊 **Analytics, Quality Diagnostics & Visualizations:** Automated statistical summaries, data quality checks, and interactive charts powered by **pandas**, **NumPy**, **Matplotlib**, and **Plotly**[cite: 8].
+- 🐍 **Controlled Python Code & Multi-Format Exports:** Generates controlled Python analysis code and exports results to **PDF**, **Excel**, **CSV**, and standalone `.py` scripts[cite: 8].
 
-4. INSTALLATION ET DEPLOIEMENT LOCAL
-1) Ouvrir un terminal dans le dossier du projet :
-   cd pandalyse_project
+---
 
-2) Installer les dependances :
-   pip install -r requirements.txt
+## 🗂️ Project Structure
+```text
+PANDALYSE/
+├── pandalyse_project/
+│   ├── pandalyse_agent.py          # Main Streamlit application & analysis agent
+│   ├── requirements.txt            # Python dependencies
+│   ├── .streamlit/
+│   │   └── config.toml             # Streamlit UI & server configuration
+│   ├── sample_datasets/
+│   │   └── Dataset_ozone.pdf       # Sample dataset for testing
+│   └── outputs/                    # Generated reports, charts & exported files
+├── Pandalyse rapport 5.pdf         # Full project report
+├── Pandalyse_presentation.pptx     # Presentation slides
+└── readme.txt                      # Deployment & execution guide
+```
 
-3) Lancer l'application Streamlit :
-   streamlit run pandalyse_agent.py
+---
 
-4) Ouvrir l'interface dans le navigateur a l'adresse :
-   http://localhost:8501
+## 🚀 Installation & Usage
+1. **Clone the repository and enter the project directory:**
+```bash
+git clone [https://github.com/Yassinewex/PANDALYSE.git](https://github.com/Yassinewex/PANDALYSE.git)
+cd PANDALYSE/pandalyse_project
+```
 
-5. TEST AUTOMATIQUE INTEGRE
-Pour verifier le bon fonctionnement de l'application en ligne de commande :
-python pandalyse_agent.py --test
+2. **Install Python dependencies:**
+```bash
+pip install -r requirements.txt
+```
 
-6. AUTEURS
-- Hibat-Allah El Kadi (SM10030/18)
-- Yassir Lougaghi (SM10008/24)
-- Mohamed Yassin El Ouchki (SM10061/23)
-Annee scolaire : 2026/2027
+3. **Run the Streamlit application:**
+```bash
+streamlit run pandalyse_agent.py
+```
+
+
